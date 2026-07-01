@@ -9,3 +9,9 @@ source greet.sh
 greet "World"
 # Hello, World!
 ```
+
+## Tests
+
+```bash
+bash tests/test_greet.sh
+```
